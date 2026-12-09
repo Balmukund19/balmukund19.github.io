@@ -49,7 +49,8 @@
     .profile { display: grid; justify-items: center; gap: 1.85rem; }
     .avatar { position: relative; isolation: isolate; width: 100%; max-width: 17.5rem; aspect-ratio: 1; border-radius: 1rem; background: var(--surface); }
     .avatar::before { content: ""; position: absolute; inset: .75rem -.75rem -.75rem .75rem; border: 2px solid var(--purple); border-radius: inherit; z-index: -1; }
-    .avatar img { display: block; width: 100%; height: 100%; border: 1px solid var(--line); border-radius: inherit; background: var(--surface); object-fit: cover; object-position: center 32%; }
+    .avatar-crop { position: absolute; inset: 0; overflow: hidden; border: 1px solid var(--line); border-radius: inherit; }
+    .avatar-crop img { position: absolute; width: 244%; height: auto; left: -44%; top: -16%; }
     h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -.035em; }
     .bio { text-align: center; }
     .role { margin: .55rem 0 1.3rem; color: var(--link); font: 600 .82rem/1.5 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
@@ -64,7 +65,6 @@
     h3 { margin: 0; font-size: 1.06rem; }
     .work p { margin: .18rem 0; }
     .topic, footer { color: var(--muted); font-size: .88rem; }
-    .repo { display: inline-block; margin-top: .3rem; font-size: .88rem; }
     footer { padding-block: 1.2rem 2rem; }
 
     @media (max-width: 42rem) {
@@ -87,7 +87,9 @@
     <section class="intro" aria-labelledby="name">
       <div class="profile">
         <div class="avatar">
-          <img src="portrait.jpg" alt="Portrait of Balmukund" width="704" height="937">
+          <div class="avatar-crop">
+            <img src="profile-photo.jpg" alt="Portrait of Balmukund" width="1100" height="667">
+          </div>
         </div>
         <a href="https://github.com/Balmukund19">@Balmukund19</a>
       </div>
@@ -95,7 +97,7 @@
         <h1 id="name">Balmukund</h1>
         <p class="role">Research profile</p>
         <p>My projects explore <strong>interactive robotics</strong> and <strong>reinforcement learning</strong>.</p>
-        <p>In <a href="https://github.com/Balmukund19/MILO">MILO</a>, I bring <span class="focus">animated expressions, camera tracking, and voice interaction</span> together in an Android robot prototype. The browser lab lets developers preview how its expressions and motion work together on a simulated rig.</p>
+        <p>In <a href="milo/">MILO</a>, I bring <span class="focus">animated expressions, camera tracking, and voice interaction</span> together in an Android robot prototype. The browser lab lets developers preview how its expressions and motion work together on a simulated rig.</p>
       </div>
     </section>
 
@@ -103,16 +105,19 @@
       <h2 id="projects-title">Selected projects</h2>
       <ul class="work">
         <li>
-          <h3>MILO</h3>
-          <p class="topic">Interactive robotics</p>
-          <p>An Android robot prototype with a browser-based editor for expressions and motion.</p>
-          <a class="repo" href="https://github.com/Balmukund19/MILO">MILO source code</a>
+          <h3><a href="beewoo/">Bee Woo</a></h3>
+          <p class="topic">Human–robot interaction</p>
+          <p>An animatronic cat robot for exploring expressive, embodied conversation.</p>
         </li>
         <li>
-          <h3>Reinforcement Learning Game</h3>
+          <h3><a href="milo/">MILO</a></h3>
+          <p class="topic">Interactive robotics</p>
+          <p>An Android robot prototype that combines an animated face, camera-based tracking, and voice interaction.</p>
+        </li>
+        <li>
+          <h3><a href="rabbit-habit/">Rabbit Habit</a></h3>
           <p class="topic">Reinforcement learning</p>
-          <p>A game project exploring reinforcement learning.</p>
-          <a class="repo" href="https://github.com/Balmukund19/Reinforcement-Learning-Game">Game source code</a>
+          <p>A grid-world simulation in which a rabbit learns to collect food and avoid capture.</p>
         </li>
       </ul>
     </section>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A grid-world simulation in which a rabbit learns to collect food and avoid capture.">
+  <title>Rabbit Habit | Balmukund's Research</title>
+  <script>
+    try {
+      if (localStorage.getItem("profile-theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+  <main>
+    <nav aria-label="Main navigation"><a href="../#projects">← Research profile and projects</a></nav>
+    <header>
+      <p class="topic">Reinforcement learning</p>
+      <h1>Rabbit Habit</h1>
+      <p class="summary">A grid-world simulation in which a rabbit learns to collect food and avoid capture.</p>
+    </header>
+    <section aria-labelledby="approach">
+      <h2 id="approach">Research approach</h2>
+      <p>The rabbit uses tabular Q-learning with local observations and rewards for gathering carrots. A hunter uses A* pathfinding, providing a consistent opponent for studying how the rabbit’s policy changes with training.</p>
+    </section>
+    <ul class="links" aria-label="Project resources">
+      <li><a href="https://www.balmukundsharma.com/bunnygame">Project write-up and demo</a></li>
+      <li><a href="https://github.com/Balmukund19/Reinforcement-Learning-Game">Source code</a></li>
+    </ul>
+  </main>
+</body>
+</html>
