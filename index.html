@@ -1,0 +1,134 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Balmukund's research profile and selected projects in robotics and reinforcement learning.">
+  <title>Balmukund | Research Profile</title>
+  <script>
+    try {
+      const theme = localStorage.getItem("profile-theme");
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f5f7;
+      --surface: #fff;
+      --ink: #211e25;
+      --muted: #62596b;
+      --purple: #7540ad;
+      --link: #653097;
+      --line: #d9c6e9;
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #211d27;
+      --surface: #2b2433;
+      --ink: #efe9f3;
+      --muted: #c3b8ce;
+      --purple: #b982e4;
+      --link: #d4adf2;
+      --line: #564366;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; border-top: 3px solid var(--purple); background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    header, main, footer { width: min(65.5rem, 100% - 2.5rem); margin-inline: auto; }
+    header { display: flex; justify-content: flex-end; padding-block: 1.8rem 2.75rem; }
+    nav { display: flex; align-items: center; gap: .35rem; }
+    a { color: var(--link); text-underline-offset: .2em; }
+    :focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+    nav a, button { padding: .3rem .65rem; border: 1px solid transparent; border-radius: .4rem; color: var(--ink); font: inherit; font-size: .9rem; text-decoration: none; }
+    button { background: transparent; cursor: pointer; }
+    nav a:hover, button:hover { border-color: var(--line); background: var(--surface); }
+
+    .intro { display: grid; grid-template-columns: minmax(0, 17.5rem) minmax(0, 38rem); justify-content: center; align-items: center; gap: 3.5rem; }
+    .profile { display: grid; justify-items: center; gap: 1.85rem; }
+    .avatar { position: relative; isolation: isolate; width: 100%; max-width: 17.5rem; aspect-ratio: 1; border-radius: 1rem; background: var(--surface); }
+    .avatar::before { content: ""; position: absolute; inset: .75rem -.75rem -.75rem .75rem; border: 2px solid var(--purple); border-radius: inherit; z-index: -1; }
+    .avatar img { display: block; width: 100%; height: 100%; border: 1px solid var(--line); border-radius: inherit; background: var(--surface); object-fit: cover; }
+    h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -.035em; }
+    .bio { text-align: center; }
+    .role { margin: .55rem 0 1.3rem; color: var(--link); font: 600 .82rem/1.5 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
+    .bio p:not(.role) { max-width: 36rem; margin: 0 auto .8rem; text-align: left; }
+    .focus { text-decoration: underline; text-decoration-color: var(--purple); text-underline-offset: .19em; }
+
+    .projects { margin-top: 3rem; }
+    h2 { margin: 0 0 .75rem; font-size: 1.5rem; }
+    h2::after { content: ""; display: block; width: 2.25rem; height: 3px; border-radius: 2px; background: var(--purple); }
+    .work { margin: 0; padding: 0; list-style: none; }
+    .work li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+    h3 { margin: 0; font-size: 1.06rem; }
+    .work p { margin: .18rem 0; }
+    .topic, footer { color: var(--muted); font-size: .88rem; }
+    .repo { display: inline-block; margin-top: .3rem; font-size: .88rem; }
+    footer { padding-block: 1.2rem 2rem; }
+
+    @media (max-width: 42rem) {
+      header { padding-bottom: 1.8rem; }
+      .intro { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
+      .avatar { max-width: 11rem; }
+      .bio p:not(.role) { max-width: 29rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/Balmukund19">GitHub</a>
+      <button type="button" id="theme-toggle" aria-pressed="false" hidden>Dark mode</button>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="name">
+      <div class="profile">
+        <div class="avatar">
+          <img src="https://avatars.githubusercontent.com/u/133973184?v=4" alt="Balmukund's GitHub avatar" width="280" height="280">
+        </div>
+        <a href="https://github.com/Balmukund19">@Balmukund19</a>
+      </div>
+      <div class="bio">
+        <h1 id="name">Balmukund</h1>
+        <p class="role">Research profile</p>
+        <p>My projects explore <strong>interactive robotics</strong> and <strong>reinforcement learning</strong>.</p>
+        <p>In <a href="https://github.com/Balmukund19/MILO">MILO</a>, I bring <span class="focus">animated expressions, camera tracking, and voice interaction</span> together in an Android robot prototype. The browser lab lets developers preview how its expressions and motion work together on a simulated rig.</p>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <ul class="work">
+        <li>
+          <h3>MILO</h3>
+          <p class="topic">Interactive robotics</p>
+          <p>An Android robot prototype with a browser-based editor for expressions and motion.</p>
+          <a class="repo" href="https://github.com/Balmukund19/MILO">MILO source code</a>
+        </li>
+        <li>
+          <h3>Reinforcement Learning Game</h3>
+          <p class="topic">Reinforcement learning</p>
+          <p>A game project exploring reinforcement learning.</p>
+          <a class="repo" href="https://github.com/Balmukund19/Reinforcement-Learning-Game">Game source code</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>Balmukund</footer>
+  <script>
+    const toggle = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+    toggle.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+    toggle.hidden = false;
+    toggle.addEventListener("click", () => {
+      const dark = root.dataset.theme !== "dark";
+      root.dataset.theme = dark ? "dark" : "light";
+      toggle.setAttribute("aria-pressed", String(dark));
+      try { localStorage.setItem("profile-theme", root.dataset.theme); } catch {}
+    });
+  </script>
+</body>
+</html>
