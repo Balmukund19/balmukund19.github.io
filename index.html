@@ -15,9 +15,9 @@
   <style>
 
     * { box-sizing: border-box; }
-    body { margin: 0; border-top: 3px solid var(--accent); background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--font); }
     header, main, footer { width: min(65.5rem, 100% - 2.5rem); margin-inline: auto; }
-    header { display: flex; justify-content: flex-end; padding-block: 1.25rem 2rem; }
+    header { display: flex; justify-content: flex-end; padding-block: 1.25rem 2.5rem; }
     nav { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
     a { color: var(--link); text-underline-offset: .2em; }
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -25,22 +25,20 @@
     button { background: transparent; cursor: pointer; }
     nav a:hover, button:hover { border-color: var(--line); background: var(--surface); }
 
-    .intro { display: grid; grid-template-columns: minmax(0, 17.5rem) minmax(0, 38rem); justify-content: center; align-items: center; gap: 3.5rem; }
-    .profile { display: grid; justify-items: center; gap: 1.85rem; }
+    .intro { display: grid; grid-template-columns: minmax(0, 17.5rem) minmax(0, 38rem); justify-content: center; align-items: start; gap: clamp(1.75rem, 5vw, 3rem); }
+    .profile { display: grid; justify-items: center; gap: .75rem; }
     .avatar { width: 100%; max-width: 18rem; aspect-ratio: 4 / 5; border-radius: var(--corners); background: var(--surface); overflow: hidden; border: 1px solid var(--line); }
     .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
     h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -.035em; }
     .bio { text-align: left; }
-    h1 { font-family: Georgia, serif; }
-    .intro { padding: clamp(1rem, 3vw, 2.1rem); background: var(--surface); border: 1px solid var(--line); border-radius: var(--corners); }
-    .role { margin: .55rem 0 1.3rem; color: var(--link); font: 600 .82rem/1.5 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
+    .role { margin: .55rem 0 1.3rem; color: var(--link); font-size: 1rem; font-weight: 500; }
     .bio p:not(.role) { max-width: 36rem; margin: 0 0 .8rem; text-align: left; }
 
     .work-section { margin-top: 3rem; }
-    h2 { margin: 0 0 .75rem; font-size: 1.5rem; }
-    h2::after { content: ""; display: block; width: 2.25rem; height: 3px; border-radius: var(--small-corners); background: var(--accent); }
+    h2 { margin: 0 0 .75rem; font-size: 1.5rem; border-bottom: 1px solid var(--line); padding-bottom: .4rem; }
     .work { margin: 0; padding: 0; list-style: none; }
-    .work li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+    .work li { padding: 1rem 0; }
+    .work li + li { border-top: 1px solid var(--line); }
     h3 { margin: 0; font-size: 1.06rem; }
     .work p { margin: .18rem 0; }
     .topic, footer { color: var(--muted); font-size: .88rem; }
@@ -57,10 +55,10 @@
 <body>
   <header>
     <nav aria-label="Main navigation">
-      <a href="#research"><span class="icon icon-research" aria-hidden="true"></span>Research</a>
-      <a href="#projects"><span class="icon icon-projects" aria-hidden="true"></span>Projects</a>
-      <a href="https://www.balmukundsharma.com/"><span class="icon icon-portfolio" aria-hidden="true"></span>Portfolio</a>
-      <a href="https://github.com/Balmukund19"><span class="icon icon-code" aria-hidden="true"></span>GitHub</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="https://www.balmukundsharma.com/">Portfolio</a>
+      <a href="https://github.com/Balmukund19">GitHub</a>
       <button type="button" id="theme-toggle" aria-pressed="false" hidden><span class="icon icon-theme" aria-hidden="true"></span>Dark mode</button>
     </nav>
   </header>
@@ -74,7 +72,7 @@
       </div>
       <div class="bio">
         <h1 id="name">Balmukund Sharma</h1>
-        <p class="role">HCI Researcher · MSIS at UT Austin</p>
+        <p class="role">HCI researcher, MSIS at UT Austin</p>
         <p>I’m a master’s student in Information Studies at UT Austin and a research assistant at <a href="https://robotics.utexas.edu/">Texas Robotics</a>, advised by <a href="https://justinhart.net/">Justin W. Hart</a> and <a href="https://karthikmahadevan.ca/">Karthik Mahadevan</a>. I work on human–computer interaction, human–robot interaction, and expressive robotics. I study how people read gaze and body motion, and how robots can use those cues to show where they’re looking and what they’re about to do.</p>
         <p>Before UT Austin, I was a lead product designer and then a design manager at <a href="https://www.balmukundsharma.com/design-sprint">Salesken</a>, where I designed AI tools for sales teams. On the <a href="https://www.balmukundsharma.com/rtacasestudy">real-time assistant</a>, I worked on when to surface a recommendation during a live call, what context it should use, and how to present it without pulling the salesperson away from the conversation. Before Salesken, I trained in industrial design.</p>
       </div>
@@ -137,3 +135,4 @@
   </script>
 </body>
 </html>
+
