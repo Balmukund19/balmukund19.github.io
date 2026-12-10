@@ -1,10 +1,10 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Balmukund's research profile and selected projects in robotics and reinforcement learning.">
-  <title>Balmukund | Research Profile</title>
+  <meta name="description" content="Balmukund Sharma studies physical human-computer interaction and expressive robotics at UT Austin.">
+  <title>Balmukund Sharma | HCI and Robotics Research</title>
   <script>
     try {
       const theme = localStorage.getItem("profile-theme");
@@ -38,7 +38,7 @@
     body { margin: 0; border-top: 3px solid var(--purple); background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
     header, main, footer { width: min(65.5rem, 100% - 2.5rem); margin-inline: auto; }
     header { display: flex; justify-content: flex-end; padding-block: 1.8rem 2.75rem; }
-    nav { display: flex; align-items: center; gap: .35rem; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
     a { color: var(--link); text-underline-offset: .2em; }
     :focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
     nav a, button { padding: .3rem .65rem; border: 1px solid transparent; border-radius: .4rem; color: var(--ink); font: inherit; font-size: .9rem; text-decoration: none; }
@@ -55,9 +55,8 @@
     .bio { text-align: center; }
     .role { margin: .55rem 0 1.3rem; color: var(--link); font: 600 .82rem/1.5 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
     .bio p:not(.role) { max-width: 36rem; margin: 0 auto .8rem; text-align: left; }
-    .focus { text-decoration: underline; text-decoration-color: var(--purple); text-underline-offset: .19em; }
 
-    .projects { margin-top: 3rem; }
+    .work-section { margin-top: 3rem; }
     h2 { margin: 0 0 .75rem; font-size: 1.5rem; }
     h2::after { content: ""; display: block; width: 2.25rem; height: 3px; border-radius: 2px; background: var(--purple); }
     .work { margin: 0; padding: 0; list-style: none; }
@@ -78,7 +77,9 @@
 <body>
   <header>
     <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
       <a href="#projects">Projects</a>
+      <a href="https://www.balmukundsharma.com/">Portfolio</a>
       <a href="https://github.com/Balmukund19">GitHub</a>
       <button type="button" id="theme-toggle" aria-pressed="false" hidden>Dark mode</button>
     </nav>
@@ -91,21 +92,42 @@
             <img src="profile-photo.jpg" alt="Portrait of Balmukund" width="1100" height="667">
           </div>
         </div>
-        <a href="https://github.com/Balmukund19">@Balmukund19</a>
+        <a href="mailto:balmukund@utexas.edu">Email</a>
       </div>
       <div class="bio">
-        <h1 id="name">Balmukund</h1>
-        <p class="role">Research profile</p>
-        <p>My projects explore <strong>interactive robotics</strong> and <strong>reinforcement learning</strong>.</p>
-        <p>In <a href="milo/">MILO</a>, I bring <span class="focus">animated expressions, camera tracking, and voice interaction</span> together in an Android robot prototype. The browser lab lets developers preview how its expressions and motion work together on a simulated rig.</p>
+        <h1 id="name">Balmukund Sharma</h1>
+        <p class="role">HCI Researcher · MSIS at UT Austin</p>
+        <p>I study how people interpret gaze, motion, and expression in physical interfaces and social robots. I’m an MS student in Information Studies at UT Austin and a graduate research assistant in the <a href="https://justinhart.net/">Living with Robots Lab</a>, where I work with Justin W. Hart and collaborate with Karthik Mahadevan and Christina E. Petlowany.</p>
+        <p>My background is in industrial design. Before UT Austin, I was a lead product designer and design manager at <a href="https://www.balmukundsharma.com/design-sprint">Salesken</a>, where I worked on real-time AI assistance, conversation analytics, and enterprise workflows.</p>
       </div>
     </section>
 
-    <section class="projects" id="projects" aria-labelledby="projects-title">
+    <section class="work-section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Ongoing research</h2>
+      <ul class="work">
+        <li>
+          <h3>MANAV · Generative animatronics</h3>
+          <p>How can researchers generate animatronic heads around the expressions their studies require?</p>
+          <p class="topic">Target venue UIST 2027</p>
+        </li>
+        <li>
+          <h3>Viewpoint-corrected robotic gaze</h3>
+          <p>How does viewpoint correction change where people perceive a robotic character to be looking?</p>
+          <p class="topic">Target venue RO-MAN 2027</p>
+        </li>
+        <li>
+          <h3>Human navigational intent</h3>
+          <p>How early can gaze, head orientation, and body motion reveal where someone intends to go?</p>
+          <p class="topic">Target venue RO-MAN 2027</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="work-section" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Selected projects</h2>
       <ul class="work">
         <li>
-          <h3><a href="beewoo/">Bee Woo</a></h3>
+          <h3><a href="beewoo/">Bee-Wo</a></h3>
           <p class="topic">Human–robot interaction</p>
           <p>An animatronic cat robot for exploring expressive, embodied conversation.</p>
         </li>
@@ -122,7 +144,7 @@
       </ul>
     </section>
   </main>
-  <footer>Balmukund</footer>
+  <footer>Balmukund Sharma</footer>
   <script>
     const toggle = document.getElementById("theme-toggle");
     const root = document.documentElement;
@@ -137,3 +159,4 @@
   </script>
 </body>
 </html>
+
