@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An Android robot prototype that combines an animated face, camera-based tracking, and voice interaction.">
-  <title>MILO | Balmukund's Research</title>
+  <meta name="description" content="An Android phone and a repurposed gimbal form a conversational prototype that coordinates gaze, facial animation, and speech.">
+  <title>MILO | Balmukund Sharma</title>
   <script>
     try {
       if (localStorage.getItem("profile-theme") === "dark") document.documentElement.dataset.theme = "dark";
@@ -15,18 +15,56 @@
 <body>
   <main>
     <nav aria-label="Main navigation"><a href="../#projects">← Research profile and projects</a></nav>
-    <header>
-      <p class="topic">Interactive robotics</p>
-      <h1>MILO</h1>
-      <p class="summary">An Android robot prototype that combines an animated face, camera-based tracking, and voice interaction.</p>
-    </header>
-    <section aria-labelledby="approach">
-      <h2 id="approach">Research approach</h2>
-      <p>A phone and gimbal form the physical prototype. A browser-based editor and simulated rig let developers author and preview expressions, motion clips, and expression-to-motion mappings.</p>
-    </section>
-    <ul class="links" aria-label="Project resources">
-      <li><a href="https://github.com/Balmukund19/MILO">Source code and documentation</a></li>
-    </ul>
+    <article>
+      <header>
+        <p class="topic">Resource-efficient human–robot interaction</p>
+        <h1>MILO</h1>
+        <p class="summary">An Android phone and a repurposed gimbal form a conversational prototype that coordinates gaze, facial animation, and speech.</p>
+        <p class="byline">Balmukund Sharma</p>
+      </header>
+      <section>
+        <h2>Research question</h2>
+        <p>Which cues make a simple device feel like an attentive character? I co-developed MILO (Mobile Interactive Learning Object) around the premise that timing and coordination matter when hardware is limited. The Motorola Edge (2024) supplies the face, camera, microphone, speaker, and computation. A DJI Osmo Mobile 2 provides the physical motion platform.</p>
+        <figure>
+          <img src="https://raw.githubusercontent.com/Balmukund19/MILO/main/docs/Milo-Handbook/assets/phone-face-038.png" alt="MILO's animated face running on an Android phone" loading="lazy" decoding="async">
+          <figcaption>Figure 1. Archived Android build showing MILO’s animated face. <a href="https://github.com/Balmukund19/MILO">MILO repository</a></figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>Interaction architecture</h2>
+        <p>CameraX and on-device ML Kit face detection supply the current Android tracking path. I explored MediaPipe in prototyping and used Facial Action Coding System (FACS) action units as a reference for facial animation. The local speech path uses Moonshine for recognition, Qwen through llama.cpp for response generation, and Kokoro for speech output.</p>
+        <figure>
+          <ol class="flow" aria-label="MILO interaction signal flow">
+            <li><strong>Sense</strong>Observe face position and capture speech.</li>
+            <li><strong>Interpret</strong>Track a face and generate a reply from the transcript.</li>
+            <li><strong>Animate</strong>Coordinate eye direction, eyelids, and mouth with conversational cues.</li>
+            <li><strong>Respond</strong>Play speech and preview head movement in the simulator.</li>
+          </ol>
+          <figcaption>Figure 2. Camera and voice provide separate inputs to the animated character.</figcaption>
+        </figure>
+        <p>Requests about drawings or the surrounding scene use a separate online vision path. The implementation blurs detected faces before upload and drops the image if detection errors. Faces that the detector misses can remain visible.</p>
+      </section>
+      <section>
+        <h2>Authoring and testing motion</h2>
+        <p>The browser lab provides a 3D preview, a pose and expression inspector, and a keyframe timeline. A designer can save or exchange clips as JSON and preview how cues such as affirmation map to head gestures. The camera capture workflow can record rotations and selected facial movements into an editable clip.</p>
+        <figure>
+          <img src="https://raw.githubusercontent.com/Balmukund19/MILO/main/docs/Milo-Handbook/assets/browser-current-editor.png" alt="MILO browser lab with rig preview, pose inspector, and keyframe timeline" loading="lazy" decoding="async">
+          <figcaption>Figure 3. Browser editor for authoring and previewing expressions and motion. <a href="https://github.com/Balmukund19/MILO/blob/main/browser/README.md">Browser lab guide</a></figcaption>
+        </figure>
+        <p>The simulator test guide covers target following, tracking loss, gesture priority, camera permissions, and offline face detection. The browser preview and simulator APK exercise behavior without moving an attached gimbal. Device latency, thermal behavior, and physical motion need separate measurements.</p>
+      </section>
+      <section>
+        <h2>Project materials</h2>
+        <ul class="links">
+          <li><a href="https://youtu.be/QBh7HmVaisI">Project documentary</a></li>
+          <li><a href="https://github.com/Balmukund19/MILO">Source and hardware notes</a></li>
+          <li><a href="https://github.com/Balmukund19/MILO/blob/main/BUILD.md.txt">Product specification</a></li>
+          <li><a href="https://github.com/Balmukund19/MILO/blob/main/docs/TESTING.md">Simulator test guide</a></li>
+        </ul>
+      </section>
+    </article>
   </main>
 </body>
 </html>
+
+
