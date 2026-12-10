@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An animatronic cat robot for exploring expressive, embodied conversation.">
-  <title>Bee Woo | Balmukund's Research</title>
+  <meta name="description" content="A cat-inspired animatronic robot for studying how physical motion and voice work together in conversation.">
+  <title>Bee-Wo | Balmukund Sharma</title>
   <script>
     try {
       if (localStorage.getItem("profile-theme") === "dark") document.documentElement.dataset.theme = "dark";
@@ -15,19 +15,51 @@
 <body>
   <main>
     <nav aria-label="Main navigation"><a href="../#projects">← Research profile and projects</a></nav>
-    <header>
-      <p class="topic">Human–robot interaction</p>
-      <h1>Bee Woo</h1>
-      <p class="summary">An animatronic cat robot for exploring expressive, embodied conversation.</p>
-    </header>
-    <section aria-labelledby="approach">
-      <h2 id="approach">Research approach</h2>
-      <p>The prototype maps conversational cues to physical expressions and synchronizes jaw motion with synthesized speech. It provides a platform for studying how motion and voice work together in a robotic character.</p>
-    </section>
-    <ul class="links" aria-label="Project resources">
-      <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot">Source code</a></li>
-      <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/About_Project.md">Project documentation</a></li>
-    </ul>
+    <article>
+      <header>
+        <p class="topic">Expressive social robotics</p>
+        <h1>Bee-Wo</h1>
+        <p class="summary">A cat-inspired animatronic robot for studying how physical motion and voice work together in conversation.</p>
+        <p class="byline">Balmukund Sharma</p>
+      </header>
+      <section>
+        <h2>Research question</h2>
+        <p>How much expressive range can a social robot achieve with a small set of movements? I built Bee-Wo to explore how people read combinations of gaze, ear position, posture, and speech. Cats offered a useful reference because small changes in those cues can signal attention or mood.</p>
+      </section>
+      <section>
+        <h2>Embodiment and behavior</h2>
+        <p>I designed and built the mobile platform, combining an omnidirectional base with servo-driven eyes, eyelids, ears, neck, jaw, and tail. The prototype explored 34 emotional and behavioral states by recombining movements. In the controller, expressive poses coexist with idle cues such as gaze shifts, ear twitches, and tail motion.</p>
+        <p>The Raspberry Pi and Arduino architecture separates sensing and behavior selection from the low-level serial control of servos and wheels. The Git repository documents both camera-driven gesture work and a conversational agent with emotion and movement cues.</p>
+      </section>
+      <section>
+        <h2>From dialogue to physical expression</h2>
+        <p>In the documented conversational path, a text turn produces a spoken reply with an emotion cue and optional drive actions. The controller selects a pose, plays synthesized speech, and moves the jaw in response to the audio waveform. This makes facial pose and speech articulation independently adjustable.</p>
+        <figure>
+          <ol class="flow" aria-label="Bee-Wo conversational path">
+            <li><strong>Dialogue</strong>Generate reply and behavior cues.</li>
+            <li><strong>Parsing</strong>Separate speech, emotion, and drive actions.</li>
+            <li><strong>Control</strong>Send pose and wheel commands over serial.</li>
+            <li><strong>Playback</strong>Synchronize jaw motion with the speech waveform.</li>
+          </ol>
+          <figcaption>Figure 1. Signal flow in the documented conversational prototype.</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>Prototype scope</h2>
+        <p>The project demonstrates coordination among speech, gesture, and motion. The behavior repertoire counts designed states. How reliably people identify those states remains an open question. The repository also describes a planned lightweight gesture classifier whose training and evaluation remain future work.</p>
+      </section>
+      <section>
+        <h2>Project materials</h2>
+        <ul class="links">
+          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot">Source repository</a></li>
+          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/About_Project.md">Conversational agent documentation</a></li>
+          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/robot_runtime.py">Robot controller</a></li>
+          <li><a href="https://www.balmukundsharma.com/">Product portfolio</a></li>
+        </ul>
+      </section>
+    </article>
   </main>
 </body>
 </html>
+
+
