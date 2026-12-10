@@ -28,11 +28,12 @@
     .intro { display: grid; grid-template-columns: minmax(0, 17.5rem) minmax(0, 38rem); justify-content: center; align-items: start; gap: clamp(1.75rem, 5vw, 3rem); }
     .profile { display: grid; justify-items: center; gap: .75rem; }
     .avatar { width: 100%; max-width: 17.5rem; aspect-ratio: 1; border-radius: var(--corners); background: var(--surface); overflow: hidden; border: 1px solid var(--line); }
-    .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 24% 38%; transform: scale(1.18); transform-origin: 50% 40%; }
+    .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 24% 38%; transform: scale(1.38); transform-origin: 50% 37%; }
     h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -.035em; }
     .bio { text-align: left; }
     .role { margin: .55rem 0 1.3rem; color: var(--link); font-size: 1rem; font-weight: 500; }
     .bio p:not(.role) { max-width: 36rem; margin: 0 0 .8rem; text-align: left; }
+    .research-goal { font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .16em; }
 
     .work-section { margin-top: 3rem; }
     h2 { margin: 0 0 .75rem; font-size: 1.5rem; border-bottom: 1px solid var(--line); padding-bottom: .4rem; }
@@ -73,7 +74,7 @@
       <div class="bio">
         <h1 id="name">Balmukund Sharma</h1>
         <p class="role">HCI researcher, MSIS at UT Austin</p>
-        <p>I’m a master’s student in Information Studies at UT Austin and a research assistant at <a href="https://robotics.utexas.edu/">Texas Robotics</a>, advised by <a href="https://justinhart.net/">Justin W. Hart</a> and <a href="https://karthikmahadevan.ca/">Karthik Mahadevan</a>. I work on human–computer interaction, human–robot interaction, and expressive robotics. I study how people read gaze and body motion, and how robots can use those cues to show where they’re looking and what they’re about to do.</p>
+        <p>I’m a master’s student in Information Studies at UT Austin and a research assistant at <a href="https://robotics.utexas.edu/">Texas Robotics</a>, advised by <a href="https://justinhart.net/">Justin W. Hart</a> and <a href="https://karthikmahadevan.ca/">Karthik Mahadevan</a>. I work on human–computer interaction, human–robot interaction, and expressive robotics. I study how people read gaze and body motion, and how robots can use those cues to show where they’re looking and what they’re about to do. <span class="research-goal">My long-term goal is to develop accessible robotic systems and design frameworks that advance the way humans interact with intelligent physical systems.</span></p>
         <p>Before UT Austin, I was a lead product designer and then a design manager at <a href="https://www.balmukundsharma.com/design-sprint">Salesken</a>, where I designed AI tools for sales teams. On the <a href="https://www.balmukundsharma.com/rtacasestudy">real-time assistant</a>, I worked on when to surface a recommendation during a live call, what context it should use, and how to present it without pulling the salesperson away from the conversation. Before Salesken, I trained in industrial design.</p>
       </div>
     </section>
