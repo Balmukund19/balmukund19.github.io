@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A grid-world simulation in which a rabbit learns to collect food and avoid capture.">
-  <title>Rabbit Habit | Balmukund's Research</title>
+  <meta name="description" content="A grid-world experiment in which a tabular Q-learning agent forages while an A* hunter pursues it.">
+  <title>Rabbit Habit | Balmukund Sharma</title>
   <script>
     try {
       if (localStorage.getItem("profile-theme") === "dark") document.documentElement.dataset.theme = "dark";
@@ -15,19 +15,62 @@
 <body>
   <main>
     <nav aria-label="Main navigation"><a href="../#projects">← Research profile and projects</a></nav>
-    <header>
-      <p class="topic">Reinforcement learning</p>
-      <h1>Rabbit Habit</h1>
-      <p class="summary">A grid-world simulation in which a rabbit learns to collect food and avoid capture.</p>
-    </header>
-    <section aria-labelledby="approach">
-      <h2 id="approach">Research approach</h2>
-      <p>The rabbit uses tabular Q-learning with local observations and rewards for gathering carrots. A hunter uses A* pathfinding, providing a consistent opponent for studying how the rabbit’s policy changes with training.</p>
-    </section>
-    <ul class="links" aria-label="Project resources">
-      <li><a href="https://www.balmukundsharma.com/bunnygame">Project write-up and demo</a></li>
-      <li><a href="https://github.com/Balmukund19/Reinforcement-Learning-Game">Source code</a></li>
-    </ul>
+    <article>
+      <header>
+        <p class="topic">Reinforcement learning · Game AI</p>
+        <h1>Rabbit Habit</h1>
+        <p class="summary">A grid-world experiment in which a tabular Q-learning agent forages while an A* hunter pursues it.</p>
+        <p class="byline">Balmukund Sharma and Jiayu Wang</p>
+      </header>
+      <section>
+        <h2>Research question</h2>
+        <p>Can a rabbit learn to collect resources efficiently while evading a deterministic pursuer? We co-developed a Python simulation and a playable Tkinter game to study how the reward function, observation design, and maze geometry shape that behavior.</p>
+      </section>
+      <section>
+        <h2>Environment and training</h2>
+        <p>The rabbit chooses among four cardinal moves using an epsilon-greedy policy. Its state encodes the eight neighboring cells for walls and quantizes the relative direction of both hunter and carrot. The final report estimates roughly 20,000 possible states for this compact representation. The hunter uses A* with Manhattan distance to plan its pursuit.</p>
+        <figure>
+          <ol class="flow" aria-label="Rabbit Habit training loop">
+            <li><strong>Observe</strong>Encode nearby walls, carrot direction, and hunter direction.</li>
+            <li><strong>Act</strong>Select a rabbit move from the Q-table or explore.</li>
+            <li><strong>Resolve</strong>Advance the A* hunter and check collisions.</li>
+            <li><strong>Learn</strong>Update the Q-table and log the outcome.</li>
+          </ol>
+          <figcaption>Figure 1. Each update uses local observations and the reward from the resulting transition.</figcaption>
+        </figure>
+        <p>The reward is −1 per move, +50 for a carrot, and −100 for capture. A carrot respawns and the life continues. Capture ends the life and resets the agents. The training loop runs without drawing the Tkinter interface and saves Q-table snapshots for playable levels.</p>
+      </section>
+      <section>
+        <h2>Training results</h2>
+        <p>Across two maze configurations, the final report describes the rolling success measure rising from roughly 0–5% early in training to 40–55% after about 4,000 episodes. The metrics implementation records each carrot as a positive event and each capture as a negative event. Multiple carrots can occur within one life, so the rate describes the balance of those recorded events.</p>
+        <figure>
+          <div class="chart" aria-label="Reported ranges for steps to collect a carrot">
+            <div class="chart-label"><strong>Early training</strong><span>50–70 steps</span></div>
+            <div class="track" aria-hidden="true"><span class="range" style="--start:62.5%; --span:25%"></span></div>
+            <div class="chart-label"><strong>By about 2,000 episodes</strong><span>15–20 steps</span></div>
+            <div class="track" aria-hidden="true"><span class="range" style="--start:18.75%; --span:6.25%"></span></div>
+            <div class="scale" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80 steps</span></div>
+          </div>
+          <figcaption>Figure 2. Approximate steps per carrot at two training stages, redrawn from the final report, pp. 16–17. Bars show the reported ranges on a common scale.</figcaption>
+        </figure>
+        <p>The report also describes cumulative reward per life trending upward from an early cluster near the capture penalty. These are descriptive training observations. A fixed-policy evaluation across held-out maps and seeds would help separate learned navigation from the effects of exploration and maze layout.</p>
+      </section>
+      <section>
+        <h2>From simulation to game</h2>
+        <p>In playable mode, a person controls the hunter. The levels use different Q-table snapshots and maze layouts so players can see the difference between early exploration and trained behavior. Separating simulation ticks from rendering made it possible to train quickly and keep the interface responsive during play.</p>
+      </section>
+      <section>
+        <h2>Project materials</h2>
+        <ul class="links">
+          <li><a href="https://drive.google.com/file/d/1BjOUSntTJkXgyR-fXAUUfk3iRMuH_Lor/view?usp=sharing">Final report</a></li>
+          <li><a href="https://github.com/jiaayw/PlayBunny">PlayBunny source</a></li>
+          <li><a href="https://github.com/jiaayw/PlayBunny/blob/main/metrics_viz.py">Metrics implementation</a></li>
+          <li><a href="https://www.balmukundsharma.com/bunnygame">Portfolio write-up and demos</a></li>
+        </ul>
+      </section>
+    </article>
   </main>
 </body>
 </html>
+
+
