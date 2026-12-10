@@ -5,6 +5,8 @@
   --purple: #7540ad;
   --link: #653097;
   --line: #d9c6e9;
+  --surface: #fff;
+  --muted: #62596b;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -13,6 +15,8 @@
   --purple: #b982e4;
   --link: #d4adf2;
   --line: #564366;
+  --surface: #2b2433;
+  --muted: #c3b8ce;
 }
 * { box-sizing: border-box; }
 body { margin: 0; border-top: 3px solid var(--purple); background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
@@ -26,3 +30,18 @@ h2 { margin-bottom: .65rem; font-size: 1.35rem; }
 h2::after { content: ""; display: block; width: 2.25rem; height: 3px; border-radius: 2px; background: var(--purple); }
 .summary { margin-bottom: 0; font-size: 1.15rem; }
 .links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; list-style: none; }
+article section { margin-block: 2.25rem; }
+figure { margin: 1.5rem 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .5rem; }
+figcaption { margin-top: .6rem; color: var(--muted); font-size: .9rem; }
+.byline { color: var(--muted); margin-bottom: 0; font-size: .9rem; }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .65rem; margin: 0; padding: 0; list-style: none; counter-reset: stage; }
+.flow li { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: .7rem; font-size: .9rem; }
+.flow li::before { counter-increment: stage; content: counter(stage, decimal-leading-zero); display: block; font-weight: 700; color: var(--link); }
+.flow strong { display: block; }
+.chart { display: grid; gap: .7rem; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem; }
+.chart-label { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; font-size: .9rem; }
+.track { position: relative; height: .65rem; background: var(--line); border-radius: .2rem; }
+.range { position: absolute; inset-block: 0; left: var(--start); width: var(--span); background: var(--purple); border-radius: inherit; }
+.scale { display: flex; justify-content: space-between; color: var(--muted); font-size: .85rem; }
+
