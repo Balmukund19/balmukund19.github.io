@@ -10,11 +10,12 @@
       if (localStorage.getItem("profile-theme") === "dark") document.documentElement.dataset.theme = "dark";
     } catch {}
   </script>
+  <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="../project.css">
 </head>
 <body>
   <main>
-    <nav aria-label="Main navigation"><a href="../#projects">← Research profile and projects</a></nav>
+    <nav aria-label="Main navigation"><a href="../#projects"><span class="icon icon-back" aria-hidden="true"></span>Research profile and projects</a></nav>
     <article>
       <header>
         <p class="topic">Expressive social robotics</p>
@@ -22,6 +23,10 @@
         <p class="summary">A cat-inspired animatronic robot for studying how physical motion and voice work together in conversation.</p>
         <p class="byline">Balmukund Sharma</p>
       </header>
+      <section class="abstract" aria-labelledby="abstract-title">
+        <h2 id="abstract-title"><span class="icon icon-doc" aria-hidden="true"></span>Abstract</h2>
+        <p>Bee-Wo is a mobile, cat-inspired robot that explores how combinations of gaze, posture, and speech communicate social cues. The prototype combines an omnidirectional base with servo-actuated features and a conversational controller that maps dialogue cues to poses and synchronizes jaw motion to synthetic speech. The work contributes a physical platform and a repertoire of 34 designed emotional and behavioral states for studying how people interpret these cues.</p>
+      </section>
       <section>
         <h2>Research question</h2>
         <p>How much expressive range can a social robot achieve with a small set of movements? I built Bee-Wo to explore how people read combinations of gaze, ear position, posture, and speech. Cats offered a useful reference because small changes in those cues can signal attention or mood.</p>
@@ -31,6 +36,10 @@
         <p>I designed and built the mobile platform, combining an omnidirectional base with servo-driven eyes, eyelids, ears, neck, jaw, and tail. The prototype explored 34 emotional and behavioral states by recombining movements. In the controller, expressive poses coexist with idle cues such as gaze shifts, ear twitches, and tail motion.</p>
         <p>The Raspberry Pi and Arduino architecture separates sensing and behavior selection from the low-level serial control of servos and wheels. The Git repository documents both camera-driven gesture work and a conversational agent with emotion and movement cues.</p>
       </section>
+        <figure>
+          <img src="https://static.wixstatic.com/media/38886a_16d674ca38e14cc1a262dea96f05ca0a~mv2.png" alt="Bee-Wo project image from the prototype portfolio" loading="lazy" decoding="async">
+          <figcaption><strong>Figure 1.</strong> Bee-Wo project image from the <a href="https://www.balmukundsharma.com/beewo">prototype portfolio</a>.</figcaption>
+        </figure>
       <section>
         <h2>From dialogue to physical expression</h2>
         <p>In the documented conversational path, a text turn produces a spoken reply with an emotion cue and optional drive actions. The controller selects a pose, plays synthesized speech, and moves the jaw in response to the audio waveform. This makes facial pose and speech articulation independently adjustable.</p>
@@ -41,7 +50,7 @@
             <li><strong>Control</strong>Send pose and wheel commands over serial.</li>
             <li><strong>Playback</strong>Synchronize jaw motion with the speech waveform.</li>
           </ol>
-          <figcaption>Figure 1. Signal flow in the documented conversational prototype.</figcaption>
+          <figcaption><strong>Figure 2.</strong> Signal flow in the documented conversational prototype.</figcaption>
         </figure>
       </section>
       <section>
@@ -51,15 +60,13 @@
       <section>
         <h2>Project materials</h2>
         <ul class="links">
-          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot">Source repository</a></li>
-          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/About_Project.md">Conversational agent documentation</a></li>
-          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/robot_runtime.py">Robot controller</a></li>
-          <li><a href="https://www.balmukundsharma.com/">Product portfolio</a></li>
+          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot"><span class="icon icon-code" aria-hidden="true"></span>Source repository</a></li>
+          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/About_Project.md"><span class="icon icon-doc" aria-hidden="true"></span>Conversational agent documentation</a></li>
+          <li><a href="https://github.com/Balmukund19/Bee_Wo_Catbot/blob/main/robot_runtime.py"><span class="icon icon-doc" aria-hidden="true"></span>Robot controller</a></li>
+          <li><a href="https://www.balmukundsharma.com/"><span class="icon icon-external" aria-hidden="true"></span>Product portfolio</a></li>
         </ul>
       </section>
     </article>
   </main>
 </body>
 </html>
-
-

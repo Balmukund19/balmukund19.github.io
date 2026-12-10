@@ -10,11 +10,12 @@
       if (localStorage.getItem("profile-theme") === "dark") document.documentElement.dataset.theme = "dark";
     } catch {}
   </script>
+  <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="../project.css">
 </head>
 <body>
   <main>
-    <nav aria-label="Main navigation"><a href="../#projects">← Research profile and projects</a></nav>
+    <nav aria-label="Main navigation"><a href="../#projects"><span class="icon icon-back" aria-hidden="true"></span>Research profile and projects</a></nav>
     <article>
       <header>
         <p class="topic">Reinforcement learning · Game AI</p>
@@ -22,6 +23,10 @@
         <p class="summary">A grid-world experiment in which a tabular Q-learning agent forages while an A* hunter pursues it.</p>
         <p class="byline">Balmukund Sharma and Jiayu Wang</p>
       </header>
+      <section class="abstract" aria-labelledby="abstract-title">
+        <h2 id="abstract-title"><span class="icon icon-doc" aria-hidden="true"></span>Abstract</h2>
+        <p>Rabbit Habit tests whether a tabular Q-learning agent can forage efficiently under pursuit. The rabbit observes nearby walls and the relative direction of an A* hunter and a carrot. Across two training maps, the final report describes a shift from approximately 50–70 to 15–20 steps per carrot and a late-training rolling success measure of 40–55%. The playable game lets a person pursue rabbits trained to different stages.</p>
+      </section>
       <section>
         <h2>Research question</h2>
         <p>Can a rabbit learn to collect resources efficiently while evading a deterministic pursuer? We co-developed a Python simulation and a playable Tkinter game to study how the reward function, observation design, and maze geometry shape that behavior.</p>
@@ -36,22 +41,24 @@
             <li><strong>Resolve</strong>Advance the A* hunter and check collisions.</li>
             <li><strong>Learn</strong>Update the Q-table and log the outcome.</li>
           </ol>
-          <figcaption>Figure 1. Each update uses local observations and the reward from the resulting transition.</figcaption>
+          <figcaption><strong>Figure 1.</strong> Each update uses local observations and the reward from the resulting transition.</figcaption>
         </figure>
         <p>The reward is −1 per move, +50 for a carrot, and −100 for capture. A carrot respawns and the life continues. Capture ends the life and resets the agents. The training loop runs without drawing the Tkinter interface and saves Q-table snapshots for playable levels.</p>
       </section>
       <section>
         <h2>Training results</h2>
         <p>Across two maze configurations, the final report describes the rolling success measure rising from roughly 0–5% early in training to 40–55% after about 4,000 episodes. The metrics implementation records each carrot as a positive event and each capture as a negative event. Multiple carrots can occur within one life, so the rate describes the balance of those recorded events.</p>
-        <figure>
-          <div class="chart" aria-label="Reported ranges for steps to collect a carrot">
-            <div class="chart-label"><strong>Early training</strong><span>50–70 steps</span></div>
-            <div class="track" aria-hidden="true"><span class="range" style="--start:62.5%; --span:25%"></span></div>
-            <div class="chart-label"><strong>By about 2,000 episodes</strong><span>15–20 steps</span></div>
-            <div class="track" aria-hidden="true"><span class="range" style="--start:18.75%; --span:6.25%"></span></div>
-            <div class="scale" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80 steps</span></div>
-          </div>
-          <figcaption>Figure 2. Approximate steps per carrot at two training stages, redrawn from the final report, pp. 16–17. Bars show the reported ranges on a common scale.</figcaption>
+        <figure class="report-figure">
+          <a href="../media/rabbit-success-rate.webp"><img src="../media/rabbit-success-rate.webp" alt="Original training plot of rolling success across logged outcomes" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Figure 2.</strong> Rolling success during training. Original plot from the final report, p. 16.</figcaption>
+        </figure>
+        <figure class="report-figure">
+          <a href="../media/rabbit-steps-per-carrot.webp"><img src="../media/rabbit-steps-per-carrot.webp" alt="Original training plot of steps taken to collect a carrot" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Figure 3.</strong> Steps between carrot acquisitions. Original plot from the final report, p. 17.</figcaption>
+        </figure>
+        <figure class="report-figure">
+          <a href="../media/rabbit-cumulative-reward.webp"><img src="../media/rabbit-cumulative-reward.webp" alt="Original training plot of cumulative reward per rabbit life" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Figure 4.</strong> Cumulative reward per life. Original plot from the final report, p. 18.</figcaption>
         </figure>
         <p>The report also describes cumulative reward per life trending upward from an early cluster near the capture penalty. These are descriptive training observations. A fixed-policy evaluation across held-out maps and seeds would help separate learned navigation from the effects of exploration and maze layout.</p>
       </section>
@@ -59,18 +66,20 @@
         <h2>From simulation to game</h2>
         <p>In playable mode, a person controls the hunter. The levels use different Q-table snapshots and maze layouts so players can see the difference between early exploration and trained behavior. Separating simulation ticks from rendering made it possible to train quickly and keep the interface responsive during play.</p>
       </section>
+        <figure class="report-figure">
+          <a href="../media/rabbit-maze-iterations.webp"><img src="../media/rabbit-maze-iterations.webp" alt="A strip of Rabbit Habit grid-world maze and visual design iterations" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Figure 5.</strong> World design iterations from the final report, p. 15.</figcaption>
+        </figure>
       <section>
         <h2>Project materials</h2>
         <ul class="links">
-          <li><a href="https://drive.google.com/file/d/1BjOUSntTJkXgyR-fXAUUfk3iRMuH_Lor/view?usp=sharing">Final report</a></li>
-          <li><a href="https://github.com/jiaayw/PlayBunny">PlayBunny source</a></li>
-          <li><a href="https://github.com/jiaayw/PlayBunny/blob/main/metrics_viz.py">Metrics implementation</a></li>
-          <li><a href="https://www.balmukundsharma.com/bunnygame">Portfolio write-up and demos</a></li>
+          <li><a href="https://drive.google.com/file/d/1BjOUSntTJkXgyR-fXAUUfk3iRMuH_Lor/view?usp=sharing"><span class="icon icon-doc" aria-hidden="true"></span>Final report</a></li>
+          <li><a href="https://github.com/jiaayw/PlayBunny"><span class="icon icon-code" aria-hidden="true"></span>PlayBunny source</a></li>
+          <li><a href="https://github.com/jiaayw/PlayBunny/blob/main/metrics_viz.py"><span class="icon icon-doc" aria-hidden="true"></span>Metrics implementation</a></li>
+          <li><a href="https://www.balmukundsharma.com/bunnygame"><span class="icon icon-external" aria-hidden="true"></span>Portfolio write-up and demos</a></li>
         </ul>
       </section>
     </article>
   </main>
 </body>
 </html>
-
-

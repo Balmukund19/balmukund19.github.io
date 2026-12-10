@@ -11,54 +11,34 @@
       if (theme) document.documentElement.dataset.theme = theme;
     } catch {}
   </script>
+  <link rel="stylesheet" href="site.css">
   <style>
-    :root {
-      color-scheme: light;
-      --paper: #f6f5f7;
-      --surface: #fff;
-      --ink: #211e25;
-      --muted: #62596b;
-      --purple: #7540ad;
-      --link: #653097;
-      --line: #d9c6e9;
-    }
-
-    :root[data-theme="dark"] {
-      color-scheme: dark;
-      --paper: #211d27;
-      --surface: #2b2433;
-      --ink: #efe9f3;
-      --muted: #c3b8ce;
-      --purple: #b982e4;
-      --link: #d4adf2;
-      --line: #564366;
-    }
 
     * { box-sizing: border-box; }
-    body { margin: 0; border-top: 3px solid var(--purple); background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    body { margin: 0; border-top: 3px solid var(--accent); background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
     header, main, footer { width: min(65.5rem, 100% - 2.5rem); margin-inline: auto; }
-    header { display: flex; justify-content: flex-end; padding-block: 1.8rem 2.75rem; }
+    header { display: flex; justify-content: flex-end; padding-block: 1.25rem 2rem; }
     nav { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
     a { color: var(--link); text-underline-offset: .2em; }
-    :focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
-    nav a, button { padding: .3rem .65rem; border: 1px solid transparent; border-radius: .4rem; color: var(--ink); font: inherit; font-size: .9rem; text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    nav a, button { padding: .3rem .65rem; border: 1px solid transparent; border-radius: var(--small-corners); color: var(--ink); font: inherit; font-size: .9rem; text-decoration: none; }
     button { background: transparent; cursor: pointer; }
     nav a:hover, button:hover { border-color: var(--line); background: var(--surface); }
 
     .intro { display: grid; grid-template-columns: minmax(0, 17.5rem) minmax(0, 38rem); justify-content: center; align-items: center; gap: 3.5rem; }
     .profile { display: grid; justify-items: center; gap: 1.85rem; }
-    .avatar { position: relative; isolation: isolate; width: 100%; max-width: 17.5rem; aspect-ratio: 1; border-radius: 1rem; background: var(--surface); }
-    .avatar::before { content: ""; position: absolute; inset: .75rem -.75rem -.75rem .75rem; border: 2px solid var(--purple); border-radius: inherit; z-index: -1; }
-    .avatar-crop { position: absolute; inset: 0; overflow: hidden; border: 1px solid var(--line); border-radius: inherit; }
-    .avatar-crop img { position: absolute; width: 244%; height: auto; left: -44%; top: -16%; }
+    .avatar { width: 100%; max-width: 18rem; aspect-ratio: 4 / 5; border-radius: var(--corners); background: var(--surface); overflow: hidden; border: 1px solid var(--line); }
+    .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
     h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -.035em; }
-    .bio { text-align: center; }
+    .bio { text-align: left; }
+    h1 { font-family: Georgia, serif; }
+    .intro { padding: clamp(1rem, 3vw, 2.1rem); background: var(--surface); border: 1px solid var(--line); border-radius: var(--corners); }
     .role { margin: .55rem 0 1.3rem; color: var(--link); font: 600 .82rem/1.5 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
-    .bio p:not(.role) { max-width: 36rem; margin: 0 auto .8rem; text-align: left; }
+    .bio p:not(.role) { max-width: 36rem; margin: 0 0 .8rem; text-align: left; }
 
     .work-section { margin-top: 3rem; }
     h2 { margin: 0 0 .75rem; font-size: 1.5rem; }
-    h2::after { content: ""; display: block; width: 2.25rem; height: 3px; border-radius: 2px; background: var(--purple); }
+    h2::after { content: ""; display: block; width: 2.25rem; height: 3px; border-radius: var(--small-corners); background: var(--accent); }
     .work { margin: 0; padding: 0; list-style: none; }
     .work li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
     h3 { margin: 0; font-size: 1.06rem; }
@@ -70,29 +50,27 @@
       header { padding-bottom: 1.8rem; }
       .intro { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
       .avatar { max-width: 11rem; }
-      .bio p:not(.role) { max-width: 29rem; }
+      .bio { width: min(100%, 34rem); margin-inline: auto; }
     }
   </style>
 </head>
 <body>
   <header>
     <nav aria-label="Main navigation">
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="https://www.balmukundsharma.com/">Portfolio</a>
-      <a href="https://github.com/Balmukund19">GitHub</a>
-      <button type="button" id="theme-toggle" aria-pressed="false" hidden>Dark mode</button>
+      <a href="#research"><span class="icon icon-research" aria-hidden="true"></span>Research</a>
+      <a href="#projects"><span class="icon icon-projects" aria-hidden="true"></span>Projects</a>
+      <a href="https://www.balmukundsharma.com/"><span class="icon icon-portfolio" aria-hidden="true"></span>Portfolio</a>
+      <a href="https://github.com/Balmukund19"><span class="icon icon-code" aria-hidden="true"></span>GitHub</a>
+      <button type="button" id="theme-toggle" aria-pressed="false" hidden><span class="icon icon-theme" aria-hidden="true"></span>Dark mode</button>
     </nav>
   </header>
   <main>
     <section class="intro" aria-labelledby="name">
       <div class="profile">
         <div class="avatar">
-          <div class="avatar-crop">
-            <img src="profile-photo.jpg" alt="Portrait of Balmukund" width="1100" height="667">
-          </div>
+          <img src="media/balmukund-sharma.webp" alt="Balmukund Sharma in a burnt orange sweater" width="1200" height="728" fetchpriority="high">
         </div>
-        <a href="mailto:balmukund@utexas.edu">Email</a>
+        <a href="mailto:balmukund@utexas.edu"><span class="icon icon-mail" aria-hidden="true"></span>Email</a>
       </div>
       <div class="bio">
         <h1 id="name">Balmukund Sharma</h1>
@@ -159,4 +137,3 @@
   </script>
 </body>
 </html>
-
