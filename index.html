@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Balmukund Sharma studies physical human-computer interaction and expressive robotics at UT Austin.">
   <title>Balmukund Sharma | HCI and Robotics Research</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="site.css?v=roboto">
   <style>
 
@@ -17,6 +18,7 @@
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     header nav a { padding: .3rem .65rem; color: var(--ink); font-size: .9rem; text-decoration: none; }
     header nav a:hover { text-decoration: underline; }
+    .portfolio-logo { display: block; width: 1.25rem; height: 1.25rem; }
 
     .intro { display: grid; grid-template-columns: minmax(0, 17.5rem) minmax(0, 38rem); justify-content: center; align-items: start; gap: clamp(1.75rem, 5vw, 3rem); }
     .profile { display: grid; justify-items: center; gap: .75rem; }
@@ -55,14 +57,14 @@
     <nav aria-label="Main navigation">
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
-      <a href="https://www.balmukundsharma.com/">Portfolio</a>
+      <a href="https://www.balmukundsharma.com/" aria-label="Product portfolio" title="Product portfolio"><img class="portfolio-logo" src="https://static.wixstatic.com/media/38886a_13d30161ff314774be96a497467f31a6~mv2.png" alt="" width="20" height="20"></a>
     </nav>
   </header>
   <main>
     <section class="intro" aria-labelledby="name">
       <div class="profile">
         <div class="avatar">
-          <img src="media/balmukund-sharma.webp" alt="Balmukund Sharma in a burnt orange sweater" width="1200" height="728" fetchpriority="high">
+          <img src="media/balmukund-sharma-portrait.webp" alt="Balmukund Sharma in a burnt orange sweater" width="1200" height="728" fetchpriority="high">
         </div>
         <nav class="profile-links" aria-label="Profile links">
           <a href="https://github.com/Balmukund19" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.1-6-2.6m12 5v-3.3a2.9 2.9 0 0 0-.8-2.2c2.7-.3 5.6-1.3 5.6-6A4.7 4.7 0 0 0 18.5 7a4.4 4.4 0 0 0-.1-3.3s-1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.2 3.4 5.2 3.7 5.2 3.7A4.4 4.4 0 0 0 5.1 7a4.7 4.7 0 0 0-1.3 3c0 4.7 2.9 5.7 5.6 6a2.9 2.9 0 0 0-.8 2.2v3.3"/></svg></a>
@@ -75,7 +77,7 @@
         <h1 id="name">Balmukund Sharma</h1>
         <p class="role">HCI researcher, MSIS at UT Austin</p>
         <p>I’m a master’s student in Information Studies at UT Austin and a research assistant at <a href="https://robotics.utexas.edu/">Texas Robotics</a>, advised by <a href="https://justinhart.net/">Justin W. Hart</a> and <a href="https://karthikmahadevan.ca/">Karthik Mahadevan</a>. I work on <strong>human–computer interaction, human–robot interaction, and expressive robotics</strong>. I study how people read gaze and body motion, and how robots can use those cues to show where they’re looking and what they’re about to do. <span class="research-goal">My goal is to develop accessible robot platforms and design frameworks that improve how people interact with intelligent physical systems.</span></p>
-        <p>Before UT Austin, I was a lead product designer and then a design manager at <a href="https://www.balmukundsharma.com/design-sprint">Salesken</a>, where I designed AI tools for sales teams. On the <a href="https://www.balmukundsharma.com/rtacasestudy">real-time assistant</a>, I worked on when to surface a recommendation during a live call, what context it should use, and how to present it without pulling the salesperson away from the conversation. Before Salesken, I trained in industrial design.</p>
+        <p>Before UT Austin, I led interaction design and UX teams as a design manager at <a href="https://www.balmukundsharma.com/design-sprint">Salesken.ai</a>.</p>
       </div>
     </section>
 
@@ -121,7 +123,9 @@
       </ul>
     </section>
   </main>
-  <footer>Balmukund Sharma</footer>
+  <footer>&copy; <span id="copyright-year">2026</span> Balmukund Sharma</footer>
+  <script>
+    document.getElementById("copyright-year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
-
