@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balmukund19.github.io/sitemap.xml
