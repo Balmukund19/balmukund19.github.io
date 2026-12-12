@@ -13,6 +13,12 @@
   </script>
   <link rel="stylesheet" href="../site.css?v=roboto">
   <link rel="stylesheet" href="../project.css?v=roboto">
+  <style>
+    .behavior-demos summary { cursor: pointer; color: var(--link); }
+    .behavior-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; margin-top: .75rem; }
+    .behavior-grid figure { margin: 0; }
+    .behavior-grid img { aspect-ratio: 4 / 3; object-fit: contain; background: var(--surface); }
+  </style>
 </head>
 <body>
   <main>
@@ -57,6 +63,34 @@
       <section>
         <h2>Prototype scope</h2>
         <p>The project demonstrates coordination among speech, gesture, and motion. The behavior repertoire counts designed states. How reliably people identify those states remains an open question. The repository also describes a planned lightweight gesture classifier whose training and evaluation remain future work.</p>
+      </section>
+      <section aria-labelledby="behavior-title">
+        <h2 id="behavior-title">Behavior demonstrations</h2>
+        <details class="behavior-demos" open>
+          <summary>Show or hide five animated clips</summary>
+          <div class="behavior-grid">
+            <figure>
+              <img src="https://static.wixstatic.com/media/38886a_9e7d70fc78f34f1588f0af2f106400ac~mv2.gif" alt="Bee-Wo demonstrating its sleepy behavior" loading="lazy" decoding="async">
+              <figcaption>Sleepy</figcaption>
+            </figure>
+            <figure>
+              <img src="https://static.wixstatic.com/media/38886a_d662d6139ff346b39f0bfff1bcc5a0e4~mv2.gif" alt="Bee-Wo demonstrating its excited behavior" loading="lazy" decoding="async">
+              <figcaption>Excited</figcaption>
+            </figure>
+            <figure>
+              <img src="https://static.wixstatic.com/media/38886a_fd88557444c8461da342a2dacf0b9726~mv2.gif" alt="Bee-Wo demonstrating a shake-off movement" loading="lazy" decoding="async">
+              <figcaption>Shake-off</figcaption>
+            </figure>
+            <figure>
+              <img src="https://static.wixstatic.com/media/38886a_e57ba970f93f4958963d262fb8d6cc08~mv2.gif" alt="Bee-Wo looking around" loading="lazy" decoding="async">
+              <figcaption>Looking around</figcaption>
+            </figure>
+            <figure>
+              <img src="https://static.wixstatic.com/media/38886a_bd6c17445ad3444eb2bf12e75c8d7a7c~mv2.gif" alt="Bee-Wo demonstrating expressive talking" loading="lazy" decoding="async">
+              <figcaption>Expressive talking</figcaption>
+            </figure>
+          </div>
+        </details>
       </section>
       <section>
         <h2>Project materials</h2>
