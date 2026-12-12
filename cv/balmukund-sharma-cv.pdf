@@ -1,4 +1,4 @@
-%PDF-1.5
+%PDF-1.3
 %âãÏÓ
 1 0 obj
 <<
@@ -10,7 +10,7 @@ endobj
 2 0 obj
 <<
 /Count 3
-/Kids [ 3 0 R 29 0 R 39 0 R ]
+/Kids [ 3 0 R 29 0 R 38 0 R ]
 /Type /Pages
 >>
 endobj
@@ -623,7 +623,7 @@ endobj
 29 0 obj
 <<
 /Annots [ 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R ]
-/Contents 37 0 R
+/Contents 80 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Parent 2 0 R
 /Resources <<
@@ -828,23 +828,10 @@ endstream
 endobj
 38 0 obj
 <<
-/Author (Balmukund Sharma)
-/CreationDate (D\07220261211001904\05506\04700\047)
-/Creator (anonymous)
-/Keywords ()
-/ModDate (D\07220261211001904\05506\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (unspecified)
-/Title (Balmukund Sharma \174 Academic CV)
-/Trapped /False
->>
-endobj
-39 0 obj
-<<
-/Annots [ 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R ]
-/Contents 67 0 R
+/Annots [ 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R ]
+/Contents 66 0 R
 /MediaBox [ 0.0 -71.5331412 595.2756 770.356659 ]
-/Resources 68 0 R
+/Resources 67 0 R
 /Type /Page
 /Parent 2 0 R
 /BleedBox [ 0.0 -71.5331412 595.2756 770.356659 ]
@@ -853,7 +840,7 @@ endobj
 /CropBox [ 0.0 -71.5331412 595.2756 770.356659 ]
 >>
 endobj
-40 0 obj
+39 0 obj
 <<
 /A <<
 /S /URI
@@ -868,7 +855,7 @@ endobj
 /Type /Annot
 >>
 endobj
-41 0 obj
+40 0 obj
 <<
 /A <<
 /S /URI
@@ -883,7 +870,7 @@ endobj
 /Type /Annot
 >>
 endobj
-42 0 obj
+41 0 obj
 <<
 /A <<
 /S /URI
@@ -898,7 +885,7 @@ endobj
 /Type /Annot
 >>
 endobj
-43 0 obj
+42 0 obj
 <<
 /A <<
 /S /URI
@@ -913,7 +900,7 @@ endobj
 /Type /Annot
 >>
 endobj
-44 0 obj
+43 0 obj
 <<
 /A <<
 /S /URI
@@ -928,7 +915,7 @@ endobj
 /Type /Annot
 >>
 endobj
-45 0 obj
+44 0 obj
 <<
 /A <<
 /S /URI
@@ -943,7 +930,7 @@ endobj
 /Type /Annot
 >>
 endobj
-46 0 obj
+45 0 obj
 <<
 /A <<
 /S /URI
@@ -958,7 +945,7 @@ endobj
 /Type /Annot
 >>
 endobj
-47 0 obj
+46 0 obj
 <<
 /A <<
 /S /URI
@@ -973,7 +960,7 @@ endobj
 /Type /Annot
 >>
 endobj
-48 0 obj
+47 0 obj
 <<
 /A <<
 /S /URI
@@ -988,7 +975,7 @@ endobj
 /Type /Annot
 >>
 endobj
-49 0 obj
+48 0 obj
 <<
 /A <<
 /S /URI
@@ -1003,7 +990,7 @@ endobj
 /Type /Annot
 >>
 endobj
-50 0 obj
+49 0 obj
 <<
 /A <<
 /S /URI
@@ -1018,7 +1005,7 @@ endobj
 /Type /Annot
 >>
 endobj
-51 0 obj
+50 0 obj
 <<
 /A <<
 /S /URI
@@ -1033,7 +1020,7 @@ endobj
 /Type /Annot
 >>
 endobj
-52 0 obj
+51 0 obj
 <<
 /A <<
 /S /URI
@@ -1048,7 +1035,7 @@ endobj
 /Type /Annot
 >>
 endobj
-53 0 obj
+52 0 obj
 <<
 /A <<
 /S /URI
@@ -1063,7 +1050,7 @@ endobj
 /Type /Annot
 >>
 endobj
-54 0 obj
+53 0 obj
 <<
 /A <<
 /S /URI
@@ -1078,7 +1065,7 @@ endobj
 /Type /Annot
 >>
 endobj
-55 0 obj
+54 0 obj
 <<
 /A <<
 /S /URI
@@ -1093,7 +1080,7 @@ endobj
 /Type /Annot
 >>
 endobj
-56 0 obj
+55 0 obj
 <<
 /A <<
 /S /URI
@@ -1108,7 +1095,7 @@ endobj
 /Type /Annot
 >>
 endobj
-57 0 obj
+56 0 obj
 <<
 /A <<
 /S /URI
@@ -1123,7 +1110,7 @@ endobj
 /Type /Annot
 >>
 endobj
-58 0 obj
+57 0 obj
 <<
 /A <<
 /S /URI
@@ -1138,7 +1125,7 @@ endobj
 /Type /Annot
 >>
 endobj
-59 0 obj
+58 0 obj
 <<
 /A <<
 /S /URI
@@ -1153,7 +1140,7 @@ endobj
 /Type /Annot
 >>
 endobj
-60 0 obj
+59 0 obj
 <<
 /A <<
 /S /URI
@@ -1168,7 +1155,7 @@ endobj
 /Type /Annot
 >>
 endobj
-61 0 obj
+60 0 obj
 <<
 /A <<
 /S /URI
@@ -1183,7 +1170,7 @@ endobj
 /Type /Annot
 >>
 endobj
-62 0 obj
+61 0 obj
 <<
 /A <<
 /S /URI
@@ -1198,7 +1185,7 @@ endobj
 /Type /Annot
 >>
 endobj
-63 0 obj
+62 0 obj
 <<
 /A <<
 /S /URI
@@ -1213,7 +1200,7 @@ endobj
 /Type /Annot
 >>
 endobj
-64 0 obj
+63 0 obj
 <<
 /A <<
 /S /URI
@@ -1228,7 +1215,7 @@ endobj
 /Type /Annot
 >>
 endobj
-65 0 obj
+64 0 obj
 <<
 /A <<
 /S /URI
@@ -1243,7 +1230,7 @@ endobj
 /Type /Annot
 >>
 endobj
-66 0 obj
+65 0 obj
 <<
 /A <<
 /S /URI
@@ -1258,7 +1245,7 @@ endobj
 /Type /Annot
 >>
 endobj
-67 0 obj
+66 0 obj
 <<
 /Length 8421
 >>
@@ -1576,35 +1563,35 @@ Q
 
 endstream
 endobj
-68 0 obj
+67 0 obj
 <<
 /Font <<
-/F83 69 0 R
-/F86 75 0 R
+/F83 68 0 R
+/F86 74 0 R
 >>
 /ProcSet [ /PDF /Text ]
 >>
 endobj
-69 0 obj
+68 0 obj
 <<
 /BaseFont /HYWOHY+NimbusSanL-Bold
-/Encoding 70 0 R
+/Encoding 69 0 R
 /FirstChar 2
-/FontDescriptor 71 0 R
+/FontDescriptor 70 0 R
 /LastChar 150
 /Subtype /Type1
-/ToUnicode 73 0 R
+/ToUnicode 72 0 R
 /Type /Font
-/Widths 74 0 R
+/Widths 73 0 R
 >>
 endobj
-70 0 obj
+69 0 obj
 <<
 /Differences [ 2 /fi /fl 35 /numbersign /dollar /percent /ampersand /quoteright /parenleft /parenright /asterisk /plus /comma /hyphen /period /slash /zero /one /two /three /four /five /six /seven /eight /nine /colon /semicolon 61 /equal 63 /question /at /A /B /C /D /E /F /G /H /I /J /K /L /M /N /O /P /Q /R /S /T /U /V /W /X /Y 97 /a /b /c /d /e /f /g /h /i /j /k /l /m /n /o /p /q /r /s /t /u /v /w /x /y /z 124 /bar 149 /bullet /endash ]
 /Type /Encoding
 >>
 endobj
-71 0 obj
+70 0 obj
 <<
 /Ascent 722
 /CapHeight 722
@@ -1612,7 +1599,7 @@ endobj
 /Descent -217
 /Flags 4
 /FontBBox [ -173 -307 1003 949 ]
-/FontFile 72 0 R
+/FontFile 71 0 R
 /FontName /HYWOHY+NimbusSanL-Bold
 /ItalicAngle 0
 /StemV 141
@@ -1620,7 +1607,7 @@ endobj
 /XHeight 532
 >>
 endobj
-72 0 obj
+71 0 obj
 <<
 /Filter /FlateDecode
 /Length1 1608
@@ -1679,7 +1666,7 @@ hæ˜	5¼R7/äd×»Y•¾Å_)>Šy¥ÊÛJ›-²qGXá(tü€äí$~&ÁŽ#y"#½ckQ	G¾ù$àóé?
 OÌžBæ€=áû -OÜ$àC9w]³©—PJ_Ív@	îìëÝ–£ßÏ–@2¼%2Cªlf9Wœ€Ñ»ð÷é9>µ$æŽ€öGoQF®øÁ_¬+,{wü0Â9ÜpòÉ”2óù¹ÄvëUH¿ÂŸæuì·†R«)Þ`Ûùärya¼¤¡«‰ë“Akuö<Ý…ác`x‘n¾ƒŸIYýOõÿ Cå«
 endstream
 endobj
-73 0 obj
+72 0 obj
 <<
 /Filter /FlateDecode
 /Length 700
@@ -1692,23 +1679,23 @@ xœmTÁnâ0½ç+¼‡Jíb'$8B
 ñÏ¨xè?Wúðáâr¹\Õiè¦àˆo|ÿMë.—Tßõ¨â?ßnçû«§2øÝ7rX
 endstream
 endobj
-74 0 obj
+73 0 obj
 [ 611 611 167 333 611 278 333 333 0 333 584 0 611 500 333 278 0 0 0 0 0 0 0 0 0 0 0 0 333 238 278 333 474 556 556 889 722 278 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 333 333 584 584 584 611 975 722 722 722 722 667 611 778 722 278 556 722 611 833 722 778 667 778 722 667 611 722 667 944 667 667 611 333 278 333 584 556 278 556 611 556 611 556 333 611 611 278 278 556 278 889 611 611 611 611 389 556 333 611 556 778 556 556 500 389 280 389 584 0 0 0 278 556 500 1000 556 556 333 1000 667 333 1000 0 0 0 0 0 0 500 500 350 556 ]
 endobj
-75 0 obj
+74 0 obj
 <<
 /BaseFont /RTOCCT+NimbusSanL-Regu
-/Encoding 70 0 R
+/Encoding 69 0 R
 /FirstChar 2
-/FontDescriptor 76 0 R
+/FontDescriptor 75 0 R
 /LastChar 149
 /Subtype /Type1
-/ToUnicode 78 0 R
+/ToUnicode 77 0 R
 /Type /Font
-/Widths 79 0 R
+/Widths 78 0 R
 >>
 endobj
-76 0 obj
+75 0 obj
 <<
 /Ascent 712
 /CapHeight 712
@@ -1716,7 +1703,7 @@ endobj
 /Descent -213
 /Flags 4
 /FontBBox [ -174 -285 1001 953 ]
-/FontFile 77 0 R
+/FontFile 76 0 R
 /FontName /RTOCCT+NimbusSanL-Regu
 /ItalicAngle 0
 /StemV 85
@@ -1724,7 +1711,7 @@ endobj
 /XHeight 523
 >>
 endobj
-77 0 obj
+76 0 obj
 <<
 /Filter /FlateDecode
 /Length1 1144
@@ -1785,7 +1772,7 @@ x$LÎOù¥˜g“—±¢*#ò‹ËvgDS÷Ötƒ‰gÀ§4ïøx/ú†<=Ìpõ°Ãëæ€='ß7¥_ Iï¡Á¶R¤‰[Ù€‰ÙÏú
 ã‰÷¦ýôÝp
 endstream
 endobj
-78 0 obj
+77 0 obj
 <<
 /Filter /FlateDecode
 /Length 700
@@ -1796,11 +1783,116 @@ xœmTÁn£0½óÞC¥öÆ†@LE"¤¶­šjµ×œ©D’•ú÷;oÆ¤Ýj¥Ÿgæ½y_ýxÜN²º{q“èV«'wìÎCå&ùÏ
 ñÏ¨xè?Wúðáâr¹\Õyè¦àˆo|ÿMë.—Tßõ¨â?ßnãý‰ÕCü_er¨
 endstream
 endobj
-79 0 obj
+78 0 obj
 [ 500 500 167 333 556 222 333 333 0 333 584 0 611 500 333 278 0 0 0 0 0 0 0 0 0 0 0 0 333 191 278 278 355 556 556 889 667 222 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 222 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 0 0 0 222 556 333 1000 556 556 333 1000 667 333 1000 0 0 0 0 0 0 333 333 350 ]
 endobj
+79 0 obj
+<<
+/Author (Balmukund Sharma)
+/CreationDate (D\07220261211001904\05506\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261211001904\05506\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Balmukund Sharma \174 Academic CV)
+/Trapped /False
+>>
+endobj
+80 0 obj
+<<
+/Length 5930
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.75 w
+n 45 800.1398 m 554.2756 800.1398 l S
+.75 w
+.75 w
+n 45 687.7898 m 554.2756 687.7898 l S
+.75 w
+n 45 502.4398 m 554.2756 502.4398 l S
+.23 w
+BT 1 0 0 1 45 804.09 Tm 112.2048 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 11.8 Tf 14.16 TL (EDUCATION) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 486.2836 785.14 Tm 93.27026 Tz 0 0 0 rg 0 0 0 RG /F3+0 9 Tf 10.8 TL (Aug 2025 \001 May 2027) Tj ET
+.23 w
+BT 1 0 0 1 45 783.34 Tm 98.42613 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 10.8 Tf 12.96 TL (\001 ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (The University of Texas at Austin) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 525.7756 772.74 Tm 99.76185 Tz 0 0 0 rg 0 0 0 RG /F2+0 9 Tf 10.8 TL (Austin, TX) Tj ET
+.23 w
+BT 1 0 0 1 50 771.14 Tm 93.65146 Tz 0 0 0 rg 0 0 0 RG /F3+0 10.6 Tf 12.72 TL (MS in Information Studies, expected May 2027) Tj ET
+.23 w
+BT 1 0 0 1 51 758.94 Tm 95.70093 Tz 0 0 0 rg 0 0 0 RG /F2+0 10 Tf 12 TL (\001) Tj ET
+.23 w
+BT 1 0 0 1 58.61 758.94 Tm 93.19301 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (GPA: 3.70/4.00) Tj ET
+.23 w
+BT 1 0 0 1 490.7836 739.84 Tm 91.23008 Tz 0 0 0 rg 0 0 0 RG /F3+0 9 Tf 10.8 TL (Jun 2017 \001 Jun 2021) Tj ET
+.23 w
+BT 1 0 0 1 45 738.04 Tm 96.98237 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 10.8 Tf 12.96 TL (\001 ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (National Institute of Fashion Technology) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 512.7796 727.44 Tm 94.80034 Tz 0 0 0 rg 0 0 0 RG /F2+0 9 Tf 10.8 TL (Mumbai, India) Tj ET
+.23 w
+BT 1 0 0 1 50 725.84 Tm 94.5061 Tz 0 0 0 rg 0 0 0 RG /F3+0 10.6 Tf 12.72 TL (Bachelor of Design, Accessory Design) Tj ET
+.23 w
+BT 1 0 0 1 51 713.64 Tm 95.70093 Tz 0 0 0 rg 0 0 0 RG /F2+0 10 Tf 12 TL (\001) Tj ET
+.23 w
+BT 1 0 0 1 58.61 713.64 Tm 92.27666 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (CGPA: 7.8/10. Degree awarded July 2021.) Tj ET
+.23 w
+.23 w
+.23 w
+.23 w
+.23 w
+.23 w
+.23 w
+.23 w
+.23 w
+BT 1 0 0 1 45 691.7400 Tm 110.4825 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 11.8 Tf 14.16 TL (SELECTED TECHNICAL PROJECTS) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 45 670.9900 Tm 95.71132 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 10.8 Tf 12.96 TL (\001 ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (Bee-Wo \002 Expressive Social Robotics) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 51 658.6900 Tm 95.70093 Tz 0 0 0 rg 0 0 0 RG /F2+0 10 Tf 12 TL (\001) Tj ET
+.23 w
+BT 1 0 0 1 58.61 658.6900 Tm 91.77736 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (Designed and built a mobile social robot with 34 emotional and behavioral states, emotion classification, YOLOv6) Tj ET
+.23 w
+BT 1 0 0 1 58 645.8900 Tm 92.6806 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (computer vision, voice AI, omnidirectional motion, and servo-driven expressions using Raspberry Pi, Arduino, and) Tj ET
+.23 w
+BT 1 0 0 1 58 633.0900 Tm 93.47105 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (ESP32.) Tj ET
+.23 w
+BT 1 0 0 1 45 612.1900 Tm 98.69349 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 10.8 Tf 12.96 TL (\001 ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (MILO \002 Resource-Efficient Human\002Robot Interaction) Tj 0 0 0 rg 0 0 0 RG /F2+0 10.8 Tf 12.96 TL (   ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (Code) Tj 0 0 0 rg 0 0 0 RG /F2+0 10.8 Tf 12.96 TL ( | ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (Demo) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 51 599.8900 Tm 95.70093 Tz 0 0 0 rg 0 0 0 RG /F2+0 10 Tf 12 TL (\001) Tj ET
+.23 w
+BT 1 0 0 1 58.61 599.8900 Tm 91.18126 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (Co-developed a conversational robot using a smartphone and repurposed DJI gimbal. Designed FACS-inspired) Tj ET
+.23 w
+BT 1 0 0 1 58 587.0900 Tm 91.19775 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (animation, gaze tracking, speech synchronization, and physical gestures. Explored local Qwen3.5-2B inference and) Tj ET
+.23 w
+BT 1 0 0 1 58 574.2900 Tm 90.42974 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (MediaPipe, and iterated through prototyping and user feedback.) Tj ET
+.23 w
+BT 1 0 0 1 45 553.3900 Tm 99.24556 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 10.8 Tf 12.96 TL (\001 ) Tj .090196 .141176 .490196 rg .090196 .141176 .490196 RG /F2+0 10.8 Tf 12.96 TL (Rabbit Habit \002 Reinforcement Learning) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 51 541.0900 Tm 95.70093 Tz 0 0 0 rg 0 0 0 RG /F2+0 10 Tf 12 TL (\001) Tj ET
+.23 w
+BT 1 0 0 1 58.61 541.0900 Tm 92.25491 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (Co-developed a Python simulation using tabular Q-learning and A* pathfinding to study reward design, navigation,) Tj ET
+.23 w
+BT 1 0 0 1 58 528.2900 Tm 91.0675 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 12.84 TL (resource management, and survival in a grid-world with approximately 20,000 states.) Tj ET
+.23 w
+BT 1 0 0 1 45 506.3900 Tm 114.1886 Tz 0 0 0 rg 0 0 0 RG 2 Tr /F2+0 11.8 Tf 14.16 TL (SKILLS) Tj 0 Tr ET
+.23 w
+BT 1 0 0 1 51 485.75 Tm 100 Tz 0 0 0 rg /F2+0 10 Tf (\001) Tj ET
+BT 1 0 0 1 58.6 485.75 Tm 100 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 2 Tr (Programming:) Tj 0 Tr ( Python, C++, C#, ROS, ROS 2, PyTorch, OpenCV, MediaPipe.) Tj ET
+BT 1 0 0 1 51 470.75 Tm 100 Tz 0 0 0 rg /F2+0 10 Tf (\001) Tj ET
+BT 1 0 0 1 58.6 470.75 Tm 100 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 2 Tr (Fabrication:) Tj 0 Tr ( Parametric CAD, mechanism design, animatronics, electronics integration, embedded) Tj ET
+BT 1 0 0 1 58.6 457.75 Tm 100 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf (systems, actuator control, Arduino, ESP32.) Tj ET
+BT 1 0 0 1 51 442.75 Tm 100 Tz 0 0 0 rg /F2+0 10 Tf (\001) Tj ET
+BT 1 0 0 1 58.6 442.75 Tm 100 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 2 Tr (Simulation:) Tj 0 Tr ( NVIDIA Isaac Sim, Isaac Lab, MuJoCo, Unity, OpenXR.) Tj ET
+BT 1 0 0 1 51 427.75 Tm 100 Tz 0 0 0 rg /F2+0 10 Tf (\001) Tj ET
+BT 1 0 0 1 58.6 427.75 Tm 100 Tz 0 0 0 rg 0 0 0 RG /F2+0 10.7 Tf 2 Tr (Other Tools:) Tj 0 Tr ( Fusion 360, AutoCAD, Blender, ZBrush, Git, Shell, LaTeX, Figma.) Tj ET
+
+endstream
+endobj
 xref
-0 80
+0 81
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
@@ -1840,54 +1932,55 @@ xref
 0000048832 00000 n 
 0000049051 00000 n 
 0000055228 00000 n 
-0000055550 00000 n 
-0000056080 00000 n 
-0000056308 00000 n 
-0000056573 00000 n 
-0000056838 00000 n 
-0000057062 00000 n 
-0000057278 00000 n 
-0000057504 00000 n 
-0000057742 00000 n 
-0000057978 00000 n 
-0000058224 00000 n 
-0000058456 00000 n 
-0000058678 00000 n 
-0000058900 00000 n 
-0000059124 00000 n 
-0000059349 00000 n 
-0000059607 00000 n 
-0000059865 00000 n 
-0000060138 00000 n 
-0000060411 00000 n 
-0000060638 00000 n 
-0000060855 00000 n 
-0000061076 00000 n 
-0000061310 00000 n 
-0000061535 00000 n 
-0000061762 00000 n 
-0000061993 00000 n 
-0000062299 00000 n 
-0000062604 00000 n 
-0000071078 00000 n 
-0000071160 00000 n 
-0000071344 00000 n 
-0000071823 00000 n 
-0000072433 00000 n 
-0000084204 00000 n 
-0000084977 00000 n 
-0000085550 00000 n 
-0000085734 00000 n 
-0000086508 00000 n 
-0000098349 00000 n 
-0000099122 00000 n 
+0000055758 00000 n 
+0000055986 00000 n 
+0000056251 00000 n 
+0000056516 00000 n 
+0000056740 00000 n 
+0000056956 00000 n 
+0000057182 00000 n 
+0000057420 00000 n 
+0000057656 00000 n 
+0000057902 00000 n 
+0000058134 00000 n 
+0000058356 00000 n 
+0000058578 00000 n 
+0000058802 00000 n 
+0000059027 00000 n 
+0000059285 00000 n 
+0000059543 00000 n 
+0000059816 00000 n 
+0000060089 00000 n 
+0000060316 00000 n 
+0000060533 00000 n 
+0000060754 00000 n 
+0000060988 00000 n 
+0000061213 00000 n 
+0000061440 00000 n 
+0000061671 00000 n 
+0000061977 00000 n 
+0000062282 00000 n 
+0000070756 00000 n 
+0000070838 00000 n 
+0000071022 00000 n 
+0000071501 00000 n 
+0000072111 00000 n 
+0000083882 00000 n 
+0000084655 00000 n 
+0000085228 00000 n 
+0000085412 00000 n 
+0000086186 00000 n 
+0000098027 00000 n 
+0000098800 00000 n 
+0000099370 00000 n 
+0000099692 00000 n 
 trailer
 <<
-/Size 80
+/Size 81
 /Root 1 0 R
-/Info 38 0 R
+/Info 79 0 R
 /ID [ <42495d14d61c8fc402f25dab2bb500be> <42495d14d61c8fc402f25dab2bb500be> ]
 >>
 startxref
-99692
+105675
 %%EOF
